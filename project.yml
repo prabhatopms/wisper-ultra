@@ -1,0 +1,57 @@
+name: WisperUltra
+
+options:
+  bundleIdPrefix: com.wisperultra
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  WisperUltra:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: WisperUltra
+        excludes:
+          - "Resources/Info.plist"
+          - "Resources/WisperUltra.entitlements"
+    info:
+      path: WisperUltra/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: WisperUltra
+        NSMicrophoneUsageDescription: "WisperUltra records your voice to create AI-enhanced notes."
+        NSSpeechRecognitionUsageDescription: "WisperUltra uses speech recognition to transcribe your notes."
+        CFBundleURLTypes:
+          - CFBundleURLSchemes:
+              - com.wisperultra
+            CFBundleURLName: com.wisperultra
+        UIBackgroundModes:
+          - audio
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations: {}
+        UILaunchScreen: {}
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    entitlements:
+      path: WisperUltra/Resources/WisperUltra.entitlements
+      properties: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.wisperultra.app
+        INFOPLIST_FILE: WisperUltra/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: WisperUltra/Resources/WisperUltra.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES

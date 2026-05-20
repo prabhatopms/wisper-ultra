@@ -1,0 +1,400 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B6073A5D04304CAE433C7E4 /* AudioRecorderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC9742B31AC72044ED73A9B /* AudioRecorderService.swift */; };
+		13086F91ED18688B2C3E980E /* ProcessingResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62A88A21949BF0486842A7E3 /* ProcessingResult.swift */; };
+		137B72C98A50EBCEED11A09F /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8745113A33EFCC378AFA90E7 /* Note.swift */; };
+		1A9D95393FE41D9F9D5CB37E /* RecordNoteIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 307562442CA0EFC9EF3E4034 /* RecordNoteIntent.swift */; };
+		4B7D094896AB4C58DB91F533 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27917442A14F5A47EC86B18A /* RecordingView.swift */; };
+		58760FE7316711864C2E0A36 /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 466D48F94C3249CE9041AD75 /* GeminiService.swift */; };
+		58DDC1FB08ED9B1049DA22A3 /* WhisperService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AD61E8DB7C21E68DF55E614 /* WhisperService.swift */; };
+		622322F9A0F3FD5F2C9A5EED /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50FC15B03F52318C461E4BC0 /* AppState.swift */; };
+		68D1FFCFBB74CEFAAC36ED5B /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40A5062D78762F76A78ACDB4 /* ProjectsView.swift */; };
+		7F1B5218BDD13C432B4728FB /* WisperUltraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B0E6AD02BD0F270D88180F /* WisperUltraApp.swift */; };
+		8FBE219807FA58F2FB3BC457 /* GoogleDriveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607C08DC877FEE5E61010A7F /* GoogleDriveService.swift */; };
+		AB3D393F765BDE0CF729B181 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F941DB97373E5F0A80ADA266 /* ContentView.swift */; };
+		B484D535D1FD043F05115E69 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAD8FEF29AD42F54E011BD2B /* Project.swift */; };
+		BCB2E8CA7F9992D079C2BD32 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 421DB5698BD2CDB5C965F909 /* SettingsView.swift */; };
+		C0A27F5788649D9EA048B0CA /* NoteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D4C189F24996A0E6C399568 /* NoteDetailView.swift */; };
+		E40AAED95E6C316DDA64751B /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 214743B797B3FC72CA1A9A78 /* KeychainHelper.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		214743B797B3FC72CA1A9A78 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		27917442A14F5A47EC86B18A /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		2BC9742B31AC72044ED73A9B /* AudioRecorderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecorderService.swift; sourceTree = "<group>"; };
+		307562442CA0EFC9EF3E4034 /* RecordNoteIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordNoteIntent.swift; sourceTree = "<group>"; };
+		40A5062D78762F76A78ACDB4 /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
+		421DB5698BD2CDB5C965F909 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		466D48F94C3249CE9041AD75 /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		50FC15B03F52318C461E4BC0 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		5AD61E8DB7C21E68DF55E614 /* WhisperService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperService.swift; sourceTree = "<group>"; };
+		607C08DC877FEE5E61010A7F /* GoogleDriveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleDriveService.swift; sourceTree = "<group>"; };
+		62A88A21949BF0486842A7E3 /* ProcessingResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessingResult.swift; sourceTree = "<group>"; };
+		72D924EB9DD19A45C4A60424 /* WisperUltra.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WisperUltra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8745113A33EFCC378AFA90E7 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		8D4C189F24996A0E6C399568 /* NoteDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteDetailView.swift; sourceTree = "<group>"; };
+		A1B0E6AD02BD0F270D88180F /* WisperUltraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WisperUltraApp.swift; sourceTree = "<group>"; };
+		DAD8FEF29AD42F54E011BD2B /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		F941DB97373E5F0A80ADA266 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		47A81B2EEBAAF797A70DC4FD /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				307562442CA0EFC9EF3E4034 /* RecordNoteIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		529C0BD33D018443E0DCC598 /* WisperUltra */ = {
+			isa = PBXGroup;
+			children = (
+				DDE6F4F21F19E693BA3B13C4 /* App */,
+				47A81B2EEBAAF797A70DC4FD /* Intents */,
+				A1B4BDCC5FCE93BC89122E17 /* Models */,
+				73C70CBB2D9A3FCB1D5ADCBF /* Services */,
+				BCD8764DA4CCBDD2C20E1DBB /* Utilities */,
+				64A0572BEC6E409FC279791B /* Views */,
+			);
+			path = WisperUltra;
+			sourceTree = "<group>";
+		};
+		5C06F9EECFB3A39392725778 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				72D924EB9DD19A45C4A60424 /* WisperUltra.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		64A0572BEC6E409FC279791B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F941DB97373E5F0A80ADA266 /* ContentView.swift */,
+				8D4C189F24996A0E6C399568 /* NoteDetailView.swift */,
+				40A5062D78762F76A78ACDB4 /* ProjectsView.swift */,
+				27917442A14F5A47EC86B18A /* RecordingView.swift */,
+				421DB5698BD2CDB5C965F909 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		73C70CBB2D9A3FCB1D5ADCBF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2BC9742B31AC72044ED73A9B /* AudioRecorderService.swift */,
+				466D48F94C3249CE9041AD75 /* GeminiService.swift */,
+				607C08DC877FEE5E61010A7F /* GoogleDriveService.swift */,
+				5AD61E8DB7C21E68DF55E614 /* WhisperService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7924583604A0691E6B0461CD = {
+			isa = PBXGroup;
+			children = (
+				529C0BD33D018443E0DCC598 /* WisperUltra */,
+				5C06F9EECFB3A39392725778 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B4BDCC5FCE93BC89122E17 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8745113A33EFCC378AFA90E7 /* Note.swift */,
+				62A88A21949BF0486842A7E3 /* ProcessingResult.swift */,
+				DAD8FEF29AD42F54E011BD2B /* Project.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BCD8764DA4CCBDD2C20E1DBB /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				214743B797B3FC72CA1A9A78 /* KeychainHelper.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		DDE6F4F21F19E693BA3B13C4 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				50FC15B03F52318C461E4BC0 /* AppState.swift */,
+				A1B0E6AD02BD0F270D88180F /* WisperUltraApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DFD53D57DDCCF76282E6ECFF /* WisperUltra */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6A19CDAABA82C231213DC3E /* Build configuration list for PBXNativeTarget "WisperUltra" */;
+			buildPhases = (
+				2F71931D4A6D7EAF305E31E5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WisperUltra;
+			packageProductDependencies = (
+			);
+			productName = WisperUltra;
+			productReference = 72D924EB9DD19A45C4A60424 /* WisperUltra.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		856531F3CA5615B177B07126 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 92245A72BE3EA37AC0F46902 /* Build configuration list for PBXProject "WisperUltra" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7924583604A0691E6B0461CD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5C06F9EECFB3A39392725778 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DFD53D57DDCCF76282E6ECFF /* WisperUltra */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2F71931D4A6D7EAF305E31E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				622322F9A0F3FD5F2C9A5EED /* AppState.swift in Sources */,
+				0B6073A5D04304CAE433C7E4 /* AudioRecorderService.swift in Sources */,
+				AB3D393F765BDE0CF729B181 /* ContentView.swift in Sources */,
+				58760FE7316711864C2E0A36 /* GeminiService.swift in Sources */,
+				8FBE219807FA58F2FB3BC457 /* GoogleDriveService.swift in Sources */,
+				E40AAED95E6C316DDA64751B /* KeychainHelper.swift in Sources */,
+				137B72C98A50EBCEED11A09F /* Note.swift in Sources */,
+				C0A27F5788649D9EA048B0CA /* NoteDetailView.swift in Sources */,
+				13086F91ED18688B2C3E980E /* ProcessingResult.swift in Sources */,
+				B484D535D1FD043F05115E69 /* Project.swift in Sources */,
+				68D1FFCFBB74CEFAAC36ED5B /* ProjectsView.swift in Sources */,
+				1A9D95393FE41D9F9D5CB37E /* RecordNoteIntent.swift in Sources */,
+				4B7D094896AB4C58DB91F533 /* RecordingView.swift in Sources */,
+				BCB2E8CA7F9992D079C2BD32 /* SettingsView.swift in Sources */,
+				58DDC1FB08ED9B1049DA22A3 /* WhisperService.swift in Sources */,
+				7F1B5218BDD13C432B4728FB /* WisperUltraApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0EB110F8DE6FC285F7BBCBDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		5A07D7805DE79702ECE854FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WisperUltra/Resources/WisperUltra.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 5P7C44VVC8;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = WisperUltra/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wisperultra.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9E6CB8146172880E1CC3396A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WisperUltra/Resources/WisperUltra.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 5P7C44VVC8;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = WisperUltra/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wisperultra.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B9118C0EF2AAD5197380BCDF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		92245A72BE3EA37AC0F46902 /* Build configuration list for PBXProject "WisperUltra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9118C0EF2AAD5197380BCDF /* Debug */,
+				0EB110F8DE6FC285F7BBCBDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F6A19CDAABA82C231213DC3E /* Build configuration list for PBXNativeTarget "WisperUltra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A07D7805DE79702ECE854FA /* Debug */,
+				9E6CB8146172880E1CC3396A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 856531F3CA5615B177B07126 /* Project object */;
+}
